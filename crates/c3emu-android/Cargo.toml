@@ -1,0 +1,14 @@
+[package]
+name = "c3emu-android"
+description = "Nokia X2-01 (RM-709) emulator for Android, based on c3emu"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+c3emu = { path = "../c3emu", default-features = false }
+jni = "0.21"
+libc = "0.2"

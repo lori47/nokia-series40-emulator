@@ -1,0 +1,43 @@
+# Firmware / ROMs — never commit (bring your own, keep local)
+*.mcusw
+*.ppm_*
+*.image_*
+*.image
+*.bin
+*.rom
+firmware/
+c3emu-data/
+*.img
+
+# Secrets / signing
+*.keystore
+*.jks
+*.pem
+*.key
+.env
+.env.*
+credentials*
+*secret*
+
+# Rust
+/target/
+**/target/
+
+# Android build outputs
+android-app/build/
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
